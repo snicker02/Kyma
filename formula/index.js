@@ -11,7 +11,7 @@ import { BIOMES, migrateLegacy, rebirthCandidate, REBIRTH_TARGET } from './prese
 import { importFract } from './mbimport.js';
 import { setupUI } from './ui.js';
 
-export const VERSION = '2.23.0';
+export const VERSION = '2.24.0';
 
 const formula = {
   id: 'kyma',
