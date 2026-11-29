@@ -1,4 +1,4 @@
-# Kyma v2.23.0
+# Kyma v2.24.0
 
 **Kyma** (κῦμα, Greek for "wave") is a progressive WebGL1 raymarcher for Kali's **Amazing Surf** fractal family. It includes all nine of Mandelbulber's surf formulas, path tracing, volumetric glow and environment lighting. It has no dependencies and no build step. It was formerly *Amazing Surf*; old project files, discovery strings (`SURF2:`) and saved panel layouts still load.
 
@@ -535,6 +535,14 @@ Multi-stop gradients are blended in OKLab, so transitions keep even brightness i
 - **Wrap**: *Repeat* jumps from the last colour back to the first; *Mirror* runs there and back with no seam; *Auto* mirrors gradients that don't loop (Inferno, Lava…) and repeats the ones that do.
 - **Reverse**, **Gradient Hue** (a rotation around the grey axis, so brightness holds) and **Gradient Saturation**.
 - **Custom**: five colour stops, looping.
+
+**Iris library** (v2.24.0, from the Organon engine): **Iris Library…** opens the shared gradient picker from
+[Iris](https://snicker02.github.io/Iris/). It lists the gradients you saved in Iris plus Iris's built-ins and its
+6,000+ community gradients (Lea Wiggins, RK, Jane's Jux, C-91, Tatasz, Visions of Chaos and more). **🎲 Random**
+picks one at random from the whole library. Choosing *Iris library* in the Gradient menu with nothing picked opens
+the picker too. The picked gradient's 256 colours are stored in the scene, so projects, presets, discovery strings
+and keyframes keep rendering the same offline, or after the gradient is edited or deleted in Iris. Iris gradients
+don't loop, so *Auto* wrap mirrors them; set **Wrap** to *Repeat* for the plain first → last sweep.
 
 The strip under the dropdown shows the actual gradient after every modifier; click it to step to the next one. Offset, Repeat, Hue, Saturation and the custom stops all animate in the sequencer.
 

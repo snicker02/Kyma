@@ -2,7 +2,7 @@
 // Rebirth's random geometry and legacy-parameter migration.
 
 import { defaults, FOLD_NAMES, SURF_VARIANTS } from './params.js';
-import { CUSTOM_GRADIENT, GRADIENTS } from '../core/engine/gradients.js';
+import { RANDOM_GRADIENTS } from '../core/engine/gradients.js';
 import { r, ri } from '../core/engine/presets.js';
 
 // Partial presets — like v1, a biome only overrides what it names.
@@ -184,7 +184,7 @@ export function rebirthCandidate() {
     tgladWeight: Math.random() < 0.6 ? 0 : r(0, 1),
     cMult: Math.random() < 0.7 ? 0 : r(-0.3, 0.3),
     colorShift: Math.random(),
-    palette: (i => (i >= CUSTOM_GRADIENT ? i + 1 : i))(ri(GRADIENTS.length - 1)), // any built-in (not Custom)
+    palette: RANDOM_GRADIENTS[ri(RANDOM_GRADIENTS.length)], // any built-in that needs no extra data (not Custom / Imported / Iris)
     foldType: ri(FOLD_NAMES.length),
     foldType2: Math.random() < 0.7 ? 0 : 1 + ri(FOLD_NAMES.length),
     hybridPeriod: 2 + ri(3),
