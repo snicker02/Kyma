@@ -658,3 +658,7 @@ The shelf code lives in [`snicker02.github.io/shared/bridge.js`](https://github.
 - **Theme picker** (the ◐ button, bottom-left; a tab on the view edge on phones): Default, Dark, Grey, Midnight, Light, Sepia, Contrast. The choice is shared by every snicker02 app, so you only pick it once.
 - **Image and video exports** are named `Kyma YYMMDDHHmm.<ext>` (png, jpg, webm, mp4…); a second export in the same minute gets ` 2` added.
 - Both come from the shared `snicker-ui.js`.
+
+## Changelog
+
+- **3.0.0** — Desktop runs on snicker-kit, the shared snicker02 control system (Organon 1.7.0): every panel group is a floating palette beside the viewer, with compact fields, starred settings and search, and a standard top bar (Theme, Open project, Export at any size through the tiled multi-sample renderer, Undo / Redo, Random = Rebirth, Reset, Record Video, Shelf, Fullscreen, Help). Phones use the kit's docked view with tabs.
