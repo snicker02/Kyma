@@ -1053,5 +1053,12 @@ section("Kali's Amazing Surface (Fragmentarium)");
   ok(/#define HAS_EXPSM/.test(fractalFrag(0, -1, { es: true })) && /expSmoothStep\(dot\(z, z\)\)/.test(fractalFrag(0, -1, { variant: 5, es: true })), 'every variant feeds exp smoothing');
 }
 
+section('preset pictures');
+{
+  const fs = await import('node:fs'), { F } = await import('../core/engine/formula.js');
+  const none = Object.keys(F.presets).filter(k => !fs.existsSync(new URL(`../thumbs/${k}.jpg`, import.meta.url)));
+  ok(!none.length, `every preset has a picture (missing: ${none.join(', ') || 'none'})`);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

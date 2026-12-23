@@ -11,7 +11,7 @@ import { BIOMES, migrateLegacy, rebirthCandidate, REBIRTH_TARGET } from './prese
 import { importFract } from './mbimport.js';
 import { setupUI } from './ui.js';
 
-export const VERSION = '3.0.2';
+export const VERSION = '3.1.0';
 
 const formula = {
   id: 'kyma',
@@ -35,6 +35,7 @@ const formula = {
 
   // Presets (presets.js), grouped in the menu.
   presets: BIOMES,
+  thumbs: 'thumbs/',   // their pictures: python3 core/tools/thumbs.py . after adding one
   presetGroups: [
     ['Classic engine', k => !BIOMES[k].group && !BIOMES[k].v.surfVariant],
     ['Mandelbulber Amazing Surf', k => !BIOMES[k].group && !!BIOMES[k].v.surfVariant],

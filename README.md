@@ -1,4 +1,4 @@
-# Kyma v2.24.0
+# Kyma v3.1.0
 
 **Kyma** (κῦμα, Greek for "wave") is a progressive WebGL1 raymarcher for Kali's **Amazing Surf** fractal family. It includes all nine of Mandelbulber's surf formulas, path tracing, volumetric glow and environment lighting. It has no dependencies and no build step. It was formerly *Amazing Surf*; old project files, discovery strings (`SURF2:`) and saved panel layouts still load.
 
@@ -18,6 +18,8 @@ python3 -m http.server 8000
 If you already cloned without `--recurse-submodules`, run `git submodule update --init`. To move Kyma to a newer engine, run `git submodule update --remote core` on a branch, test, and commit the bump.
 
 ## Layout
+
+**Simple**, **My setup** and **Full** are at the top. It opens in Simple: presets as pictures, *More like this* (pick from eight variations), *Evolve*, *Surprise me*, undo and a one-press Save. My setup shows only the settings you tick, and Full has everything as before.
 
 The UI is docked in three columns:
 
@@ -661,6 +663,7 @@ The shelf code lives in [`snicker02.github.io/shared/bridge.js`](https://github.
 
 ## Changelog
 
+- **3.1.0** — Kyma now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 - **3.0.2** — Fix: the preset list showed white names on a white menu (Organon 1.7.2).
 - **3.0.1** — Fix: the viewer was black on desktop (Organon 1.7.1: the stage collapsed to 0 px inside the kit's view). The key-hint strip no longer sits under the palettes.
 - **3.0.0** — Desktop runs on snicker-kit, the shared snicker02 control system (Organon 1.7.0): every panel group is a floating palette beside the viewer, with compact fields, starred settings and search, and a standard top bar (Theme, Open project, Export at any size through the tiled multi-sample renderer, Undo / Redo, Random = Rebirth, Reset, Record Video, Shelf, Fullscreen, Help). Phones use the kit's docked view with tabs.
