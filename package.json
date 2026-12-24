@@ -1,6 +1,6 @@
 {
   "name": "kyma",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "private": true,
   "type": "module",
   "description": "Kyma — WebGL1 progressive raymarcher for Kali's Amazing Surf fractal family (Mandelbulber surf formulas). No dependencies.",
