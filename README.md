@@ -1,4 +1,4 @@
-# Kyma v3.1.0
+# Kyma v3.2.0
 
 **Kyma** (κῦμα, Greek for "wave") is a progressive WebGL1 raymarcher for Kali's **Amazing Surf** fractal family. It includes all nine of Mandelbulber's surf formulas, path tracing, volumetric glow and environment lighting. It has no dependencies and no build step. It was formerly *Amazing Surf*; old project files, discovery strings (`SURF2:`) and saved panel layouts still load.
 
@@ -16,6 +16,15 @@ python3 -m http.server 8000
 ```
 
 If you already cloned without `--recurse-submodules`, run `git submodule update --init`. To move Kyma to a newer engine, run `git submodule update --remote core` on a branch, test, and commit the bump.
+
+## Photo
+
+Press **Photo** under the picture. It moves in on part of the fractal, lights it from the side, focuses, sets the exposure and puts a soft backdrop behind it in colors that suit the gradient. The picture clears up while you hold still; the heaviest formulas take longest.
+
+- **Double-click** (double-tap on a phone) what should be sharp. The focus stays on it as you turn.
+- Photo stays on when you pick another preset, Evolve or press Surprise me. Press it again to put your earlier view and look back.
+- **Full → Render Mode → Photo Look** has the settings: light through thin parts and how deep it reaches, fine surface grain, wet sheen, background lights and colors, and film grain. Lens blur is *Color & Lens → Depth Focus*, and brightness is *Exposure*.
+- Photo turns off materials, the ground, the environment image, Deep Zoom and Lights 2 and 3. With materials or a ground turned back on, light no longer passes through thin parts and the surface grain and sheen are skipped.
 
 ## Layout
 
@@ -663,6 +672,7 @@ The shelf code lives in [`snicker02.github.io/shared/bridge.js`](https://github.
 
 ## Changelog
 
+- **3.2.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **3.1.0** — Kyma now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 - **3.0.2** — Fix: the preset list showed white names on a white menu (Organon 1.7.2).
 - **3.0.1** — Fix: the viewer was black on desktop (Organon 1.7.1: the stage collapsed to 0 px inside the kit's view). The key-hint strip no longer sits under the palettes.
