@@ -1,4 +1,4 @@
-# Kyma v3.2.0
+# Kyma v3.2.1
 
 **Kyma** (κῦμα, Greek for "wave") is a progressive WebGL1 raymarcher for Kali's **Amazing Surf** fractal family. It includes all nine of Mandelbulber's surf formulas, path tracing, volumetric glow and environment lighting. It has no dependencies and no build step. It was formerly *Amazing Surf*; old project files, discovery strings (`SURF2:`) and saved panel layouts still load.
 
@@ -646,6 +646,12 @@ python3 -m http.server 8000 & node tests/browser.mjs
 - dock layout geometry;
 - the UI wiring and the downloads.
 
+## Credits
+
+- **Kali** for the Amazing Surf formula (and the original `amazingsurface.frag` presets, from the [Fragmentarium examples](https://github.com/3Dickulus/Fragmentarium_Examples_Folder)), and **DarkBeam** (Luca GN) for the features he added to it.
+- **Krzysztof Marczak** and contributors for [Mandelbulber](https://github.com/buddhi1980/mandelbulber2). Kyma's surf-family formulas, Amazing IFS and the `.fract` import are reimplemented from Mandelbulber's source; the maths is ported, not the GPL code.
+- **Jorge (batjorge)** for his Mandelbulber parameter files, used as presets with his permission.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
@@ -672,6 +678,7 @@ The shelf code lives in [`snicker02.github.io/shared/bridge.js`](https://github.
 
 ## Changelog
 
+- **3.2.1** — Credits now also name **Krzysztof Marczak**, the author of [Mandelbulber](https://github.com/buddhi1980/mandelbulber2), in the app and in this README.
 - **3.2.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **3.1.0** — Kyma now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 - **3.0.2** — Fix: the preset list showed white names on a white menu (Organon 1.7.2).
